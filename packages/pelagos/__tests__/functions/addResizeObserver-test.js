@@ -14,8 +14,9 @@ describe('addResizeObserver', () => {
 		expect(observer.observe.mock.calls).toEqual([[target]]);
 
 		const contentRect = {test: 'foo'};
-		ResizeObserver.mock.calls[0][0]([{contentRect}]);
-		expect(callback.mock.calls).toEqual([[contentRect]]);
+		const entry = {contentRect};
+		ResizeObserver.mock.calls[0][0]([entry]);
+		expect(callback.mock.calls).toEqual([[contentRect, entry]]);
 
 		remove();
 		expect(observer.disconnect).toHaveBeenCalledTimes(1);

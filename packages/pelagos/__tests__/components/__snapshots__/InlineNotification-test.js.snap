@@ -1,5 +1,34 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
+exports[`InlineNotification rendering allows overriding the role 1`] = `
+<div
+  className="InlineNotification InlineNotification--info InlineNotification--inline"
+  role="alert"
+>
+  <InformationFilled
+    className="InlineNotification__icon"
+    size={20}
+  />
+  <div
+    className="InlineNotification__wrapper"
+  >
+    <span>
+      Test of notification
+    </span>
+  </div>
+  <button
+    aria-label="Dismiss"
+    className="InlineNotification__close"
+    onClick={[MockFunction]}
+    type="button"
+  >
+    <Close
+      size={20}
+    />
+  </button>
+</div>
+`;
+
 exports[`InlineNotification rendering renders expected elements 1`] = `
 <div
   className="InlineNotification InlineNotification--info"
@@ -18,6 +47,42 @@ exports[`InlineNotification rendering renders expected elements 1`] = `
 </div>
 `;
 
+exports[`InlineNotification rendering renders expected elements when actionText, onAction, and onClose are set 1`] = `
+<div
+  className="InlineNotification InlineNotification--info InlineNotification--inline"
+  role="alert"
+>
+  <InformationFilled
+    className="InlineNotification__icon"
+    size={20}
+  />
+  <div
+    className="InlineNotification__wrapper"
+  >
+    <span>
+      Test of notification
+    </span>
+  </div>
+  <Button
+    className="InlineNotification__action"
+    onClick={[MockFunction]}
+    size="small"
+    text="Test action"
+    type="ghost"
+  />
+  <button
+    aria-label="Dismiss"
+    className="InlineNotification__close"
+    onClick={[MockFunction]}
+    type="button"
+  >
+    <Close
+      size={20}
+    />
+  </button>
+</div>
+`;
+
 exports[`InlineNotification rendering renders expected elements when className is set 1`] = `
 <div
   className="InlineNotification InlineNotification--info TestClass"
@@ -33,6 +98,87 @@ exports[`InlineNotification rendering renders expected elements when className i
       Test of notification
     </span>
   </div>
+</div>
+`;
+
+exports[`InlineNotification rendering renders expected elements when onAction and actionText are set 1`] = `
+<div
+  className="InlineNotification InlineNotification--info InlineNotification--inline"
+  role="alert"
+>
+  <InformationFilled
+    className="InlineNotification__icon"
+    size={20}
+  />
+  <div
+    className="InlineNotification__wrapper"
+  >
+    <span>
+      Test of notification
+    </span>
+  </div>
+  <Button
+    className="InlineNotification__action"
+    onClick={[MockFunction]}
+    size="small"
+    text="Test action"
+    type="ghost"
+  />
+</div>
+`;
+
+exports[`InlineNotification rendering renders expected elements when onClose is set 1`] = `
+<div
+  className="InlineNotification InlineNotification--info InlineNotification--inline"
+  role="status"
+>
+  <InformationFilled
+    className="InlineNotification__icon"
+    size={20}
+  />
+  <div
+    className="InlineNotification__wrapper"
+  >
+    <span>
+      Test of notification
+    </span>
+  </div>
+  <button
+    aria-label="Dismiss"
+    className="InlineNotification__close"
+    onClick={[MockFunction]}
+    type="button"
+  >
+    <Close
+      size={20}
+    />
+  </button>
+</div>
+`;
+
+exports[`InlineNotification rendering renders expected elements when the action button is wrapped 1`] = `
+<div
+  className="InlineNotification InlineNotification--info InlineNotification--inline InlineNotification--narrow"
+  role="alert"
+>
+  <InformationFilled
+    className="InlineNotification__icon"
+    size={20}
+  />
+  <div
+    className="InlineNotification__wrapper"
+  >
+    <span>
+      Test of notification
+    </span>
+  </div>
+  <Button
+    className="InlineNotification__action"
+    onClick={[MockFunction]}
+    size="small"
+    text="Test action"
+    type="ghost"
+  />
 </div>
 `;
 
