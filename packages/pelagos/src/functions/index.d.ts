@@ -1,7 +1,10 @@
 import type {ListInputSuggestion} from '../listInput/ListInput';
 
 /** Adds a resize observer to the specified target element. */
-export function addResizeObserver(target: Element, callback: (contentRect: DOMRectReadOnly) => void): () => void;
+export function addResizeObserver(
+	target: Element,
+	callback: (contentRect: DOMRectReadOnly, entry: ResizeObserverEntry) => void
+): () => void;
 
 /** Invokes the specified function using an easing curve. */
 export function animate(duration: number, f: (position: number) => void, done?: () => void): {cancel: () => void};
