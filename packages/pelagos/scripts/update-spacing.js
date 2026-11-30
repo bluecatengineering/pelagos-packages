@@ -1,9 +1,11 @@
 'use strict';
 
-const {readFileSync, writeFileSync} = require('fs');
+const {readFileSync} = require('fs');
 const {join} = require('path');
 
 const {parse} = require('yaml');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/spacing.yaml');
 const LESS = join(__dirname, '../less/spacing.less');
@@ -16,10 +18,10 @@ const HEADER = [
 
 const spacing = Object.entries(parse(readFileSync(IN, 'utf8')));
 
-writeFileSync(
+writeFormatted(
 	LESS,
 	HEADER.concat(
 		spacing.map(([key, size]) => `@${key}: ${size}px;`),
 		''
 	).join('\n')
-);
+).catch(fail);

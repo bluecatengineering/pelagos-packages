@@ -1,11 +1,13 @@
 'use strict';
 
 const {spawn} = require('node:child_process');
-const {writeFile, readdir} = require('node:fs/promises');
+const {readdir} = require('node:fs/promises');
 const {join} = require('node:path');
 
 const {explain} = require('jsdoc-api');
 const jsdocParse = require('jsdoc-parse');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const force = process.argv[2] === '-f';
 
@@ -112,7 +114,7 @@ const generateDoc = (group, path) => {
 		.then(jsdocParse)
 		.then((result) =>
 			result.length && result[0].access !== 'private'
-				? writeFile(outputPath, renderMD(group, result)).then(() => addToGit(outputPath))
+				? writeFormatted(outputPath, renderMD(group, result)).then(() => addToGit(outputPath))
 				: null
 		);
 };
@@ -132,6 +134,4 @@ const scan = (group, basePath) =>
 		)
 	);
 
-Promise.all(['functions', 'hooks'].map((group) => scan(group, join(__dirname, '../src', group)))).catch(
-	(error) => (console.error(error), process.exit(1))
-);
+Promise.all(['functions', 'hooks'].map((group) => scan(group, join(__dirname, '../src', group)))).catch(fail);

@@ -1,9 +1,11 @@
 'use strict';
 
-const {readFileSync, writeFileSync} = require('fs');
+const {readFileSync} = require('fs');
 const {join} = require('path');
 
 const {parse} = require('yaml');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/colors.yaml');
 const LESS = join(__dirname, '../less/colors.less');
@@ -22,7 +24,7 @@ const normalColors = colors.filter(([, {normal}]) => normal);
 
 const hoverColors = colors.filter(([, {hover}]) => hover);
 
-writeFileSync(
+writeFormatted(
 	LESS,
 	HEADER.concat(
 		colors.filter(([, {tags}]) => tags && tags.includes('global')).map(toLess),
@@ -34,4 +36,4 @@ writeFileSync(
 		),
 		''
 	).join('\n')
-);
+).catch(fail);
