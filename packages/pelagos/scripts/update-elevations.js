@@ -1,9 +1,11 @@
 'use strict';
 
-const {readFileSync, writeFileSync} = require('fs');
+const {readFileSync} = require('fs');
 const {join} = require('path');
 
 const {parse} = require('yaml');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/elevations.yaml');
 const LESS = join(__dirname, '../less/elevations.less');
@@ -16,7 +18,7 @@ const HEADER = [
 
 const elevations = Object.entries(parse(readFileSync(IN, 'utf8')));
 
-writeFileSync(
+writeFormatted(
 	LESS,
 	HEADER.concat(
 		elevations.map(
@@ -29,4 +31,4 @@ writeFileSync(
 		),
 		''
 	).join('\n')
-);
+).catch(fail);

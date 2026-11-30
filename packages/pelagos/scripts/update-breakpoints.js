@@ -1,9 +1,11 @@
 'use strict';
 
-const {readFileSync, writeFileSync} = require('fs');
+const {readFileSync} = require('fs');
 const {join} = require('path');
 
 const {parse} = require('yaml');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/breakpoints.yaml');
 const LESS = join(__dirname, '../less/breakpoints.less');
@@ -28,10 +30,10 @@ const FOOTER = [
 
 const breakpoints = Object.entries(parse(readFileSync(IN, 'utf8')));
 
-writeFileSync(
+writeFormatted(
 	LESS,
 	HEADER.concat(
 		breakpoints.map(([key, size]) => `\t@${key}: ${size / 16}rem;`),
 		FOOTER
 	).join('\n')
-);
+).catch(fail);

@@ -1,9 +1,11 @@
 'use strict';
 
-const {readFileSync, writeFileSync} = require('node:fs');
+const {readFileSync} = require('node:fs');
 const {join} = require('node:path');
 
 const {parse} = require('yaml');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/themes.yaml');
 const META = join(__dirname, '../defs/themes-meta.yaml');
@@ -45,10 +47,10 @@ const themeFooter = () =>
 \t--print-medium: fade(@black, 65%);
 `;
 
-writeFileSync(
+writeFormatted(
 	LESS,
 	HEADER.concat(
 		themes.map(([key, value]) => `.theme-${key}() {\n${entriesToLess(value)}\n${themeFooter(key)}}\n`),
 		FOOTER
 	).join('\n')
-);
+).catch(fail);
