@@ -1,10 +1,11 @@
 'use strict';
 
-const {readFile, writeFile} = require('node:fs/promises');
+const {readFile} = require('node:fs/promises');
 const {join} = require('node:path');
 
 const {parse} = require('yaml');
-const {resolveConfig, format} = require('prettier');
+
+const {writeFormatted, fail} = require('./write-formatted');
 
 const IN = join(__dirname, '../defs/shadows.yaml');
 const LESS = join(__dirname, '../less/shadows.less');
@@ -15,10 +16,11 @@ const HEADER = [
 	'',
 ];
 
-Promise.all([readFile(IN, 'utf8'), resolveConfig(LESS)])
-	.then(([yamlText, options]) => {
+readFile(IN, 'utf8')
+	.then((yamlText) => {
 		const {levels, umbra, penumbra, ambient} = parse(yamlText);
-		return format(
+		return writeFormatted(
+			LESS,
 			HEADER.concat(
 				levels.map(
 					(key) =>
@@ -27,9 +29,7 @@ Promise.all([readFile(IN, 'utf8'), resolveConfig(LESS)])
 						} var(--shadow-penumbra), ${ambient[key]} var(--shadow-ambient);`
 				),
 				''
-			).join('\n'),
-			{...options, filepath: LESS}
+			).join('\n')
 		);
 	})
-	.then((code) => writeFile(LESS, code))
-	.catch((error) => (console.error(error), process.exit(1)));
+	.catch(fail);
