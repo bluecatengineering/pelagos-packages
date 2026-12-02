@@ -15,7 +15,7 @@ const renderHook = ({containerRef, liveRef = {current: {}}, latestRef = {}, boun
 		.mockReturnValueOnce(liveRef)
 		.mockReturnValueOnce(latestRef)
 		.mockReturnValueOnce(boundRef);
-	// eslint-disable-next-line react-hooks/rules-of-hooks -- hooks are mocked, this simulates a render
+	// eslint-disable-next-line @eslint-react/rules-of-hooks -- hooks are mocked, this simulates a render
 	useReorder(...args);
 	return {bind: useEffect.mock.calls[0][0], unmount: useEffect.mock.calls[1][0]};
 };

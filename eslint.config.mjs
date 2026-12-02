@@ -11,13 +11,12 @@ export default defineConfig([
 	...storybook.configs['flat/recommended'],
 	{
 		rules: {
-			'import/extensions': ['warn', 'ignorePackages', {js: 'never'}],
-			'react/no-unknown-property': ['error', {ignore: ['onPointerDown']}],
+			'import-x/extensions': ['warn', 'ignorePackages', {js: 'never'}],
 			'regexp/no-unused-capturing-group': 'off',
 		},
 		settings: {
-			react: {
-				version: '19',
+			'react-x': {
+				version: '18',
 			},
 			formComponents: ['Form'],
 		},
@@ -25,7 +24,7 @@ export default defineConfig([
 	{
 		files: ['**/*.stories.js'],
 		rules: {
-			'react-hooks/rules-of-hooks': 'off',
+			'@eslint-react/rules-of-hooks': 'off',
 		},
 	},
 	{

@@ -9,5 +9,5 @@ export default (...refs) =>
 				ref.current = current;
 			}
 		}
-		// eslint-disable-next-line react-hooks/exhaustive-deps -- the dependency is on the references and not on the array
+		// eslint-disable-next-line @eslint-react/exhaustive-deps -- the dependency is on the references and not on the array
 	}, refs);

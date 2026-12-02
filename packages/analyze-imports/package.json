@@ -17,7 +17,7 @@
     "src"
   ],
   "dependencies": {
-    "@babel/parser": "^7.13.16"
+    "@babel/parser": "^8.1.3"
   },
   "eslintConfig": {
     "rules": {

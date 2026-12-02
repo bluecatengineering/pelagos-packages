@@ -362,7 +362,7 @@ describe('LineChart', () => {
 					38,
 					262,
 					setHintData,
-					// eslint-disable-next-line react/jsx-key -- unit test
+					// eslint-disable-next-line @eslint-react/no-missing-key -- unit test
 					<MultiHint
 						title="Bottom title"
 						headerValue={1577854800000}
@@ -394,7 +394,7 @@ describe('LineChart', () => {
 					38,
 					262,
 					setHintData,
-					// eslint-disable-next-line react/jsx-key -- unit test
+					// eslint-disable-next-line @eslint-react/no-missing-key -- unit test
 					<MultiHint
 						title="Bottom title"
 						headerValue={1577854800000}
