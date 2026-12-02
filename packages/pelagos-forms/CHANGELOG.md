@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.3.2](https://github.com/bluecatengineering/pelagos-packages/compare/%40bluecateng%2Fpelagos-forms%405.3.1...%40bluecateng%2Fpelagos-forms%405.3.2) (2026-12-02)
+
+**Note:** Version bump only for package @bluecateng/pelagos-forms
+
 ## [5.3.1](https://github.com/bluecatengineering/pelagos-packages/compare/@bluecateng/pelagos-forms@5.3.0...@bluecateng/pelagos-forms@5.3.1) (2026-10-29)
 
 ### Bug Fixes

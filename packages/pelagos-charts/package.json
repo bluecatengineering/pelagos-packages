@@ -1,6 +1,6 @@
 {
   "name": "@bluecateng/pelagos-charts",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Chart components",
   "license": "ISC",
   "sideEffects": [

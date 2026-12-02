@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.3.3](https://github.com/bluecatengineering/pelagos-packages/compare/%40bluecateng%2Fpelagos-charts%400.3.2...%40bluecateng%2Fpelagos-charts%400.3.3) (2026-12-02)
+
+**Note:** Version bump only for package @bluecateng/pelagos-charts
+
 ## [0.3.2](https://github.com/bluecatengineering/pelagos-packages/compare/@bluecateng/pelagos-charts@0.3.1...@bluecateng/pelagos-charts@0.3.2) (2026-10-09)
 
 **Note:** Version bump only for package @bluecateng/pelagos-charts

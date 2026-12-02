@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.1.18](https://github.com/bluecatengineering/pelagos-packages/compare/%40bluecateng%2Fpelagos-gpt%400.1.17...%40bluecateng%2Fpelagos-gpt%400.1.18) (2026-12-02)
+
+**Note:** Version bump only for package @bluecateng/pelagos-gpt
+
 ## [0.1.17](https://github.com/bluecatengineering/pelagos-packages/compare/@bluecateng/pelagos-gpt@0.1.16...@bluecateng/pelagos-gpt@0.1.17) (2026-10-29)
 
 ### Bug Fixes

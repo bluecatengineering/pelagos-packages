@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.4](https://github.com/bluecatengineering/pelagos-packages/compare/%40bluecateng%2Fanalyze-imports%401.0.3...%40bluecateng%2Fanalyze-imports%401.0.4) (2026-12-02)
+
+**Note:** Version bump only for package @bluecateng/analyze-imports
+
 ## [1.0.3](https://github.com/bluecatengineering/pelagos-packages/compare/@bluecateng/analyze-imports@1.0.2...@bluecateng/analyze-imports@1.0.3) (2025-06-16)
 
 ### Bug Fixes

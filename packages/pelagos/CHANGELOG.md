@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [12.29.0](https://github.com/bluecatengineering/pelagos-packages/compare/%40bluecateng%2Fpelagos%4012.28.6...%40bluecateng%2Fpelagos%4012.29.0) (2026-12-02)
+
+### Features
+
+- add action and close buttons to InlineNotification ([7c2d67b](https://github.com/bluecatengineering/pelagos-packages/commit/7c2d67bf15d18da780e4c98b1db9165cfde38cf9))
+- align InlineNotification with Carbon callout spec ([21fbd21](https://github.com/bluecatengineering/pelagos-packages/commit/21fbd21bcff077905f4791f2adef670ad4d6f6a1))
+
 ## [12.28.6](https://github.com/bluecatengineering/pelagos-packages/compare/@bluecateng/pelagos@12.28.5...@bluecateng/pelagos@12.28.6) (2026-10-29)
 
 ### Bug Fixes
