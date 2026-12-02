@@ -269,7 +269,7 @@ describe('StackedBarChart', () => {
 					38,
 					262,
 					setHintData,
-					// eslint-disable-next-line react/jsx-key -- unit test
+					// eslint-disable-next-line @eslint-react/no-missing-key -- unit test
 					<MultiHint
 						title="x"
 						headerValue="foo"
@@ -301,7 +301,7 @@ describe('StackedBarChart', () => {
 					38,
 					262,
 					setHintData,
-					// eslint-disable-next-line react/jsx-key -- unit test
+					// eslint-disable-next-line @eslint-react/no-missing-key -- unit test
 					<MultiHint
 						title="x"
 						headerValue="foo"
@@ -630,7 +630,7 @@ describe('StackedBarChart', () => {
 					38,
 					262,
 					setHintData,
-					// eslint-disable-next-line react/jsx-key -- unit test
+					// eslint-disable-next-line @eslint-react/no-missing-key -- unit test
 					<MultiHint
 						title="y"
 						headerValue="foo"

@@ -34,7 +34,6 @@ export const Error = {
 	args: {id: 'error', error: true, value: 'Alpha', 'aria-label': 'Error', options, getOptionKey, renderOption},
 };
 
-// eslint-disable-next-line react/prop-types -- story
 const LayeredSelect = ({level}) => {
 	const [value, setValue] = useState('Alpha');
 	return (

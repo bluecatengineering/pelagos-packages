@@ -18,7 +18,7 @@
     "update-spacing": "node scripts/update-spacing",
     "update-themes": "node scripts/update-themes",
     "copy-l10n": "npx @bluecateng/l10n-cli build dist",
-    "bundle-dts": "dts-bundle-generator -o dist/index.d.ts --no-banner --silent src/index.d.ts",
+    "bundle-dts": "dts-bundle-generator -o dist/index.d.ts --no-banner --silent --export-referenced-types src/index.d.ts",
     "prepack": "npm run build"
   },
   "repository": {

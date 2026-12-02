@@ -6,7 +6,7 @@
   "sideEffects": false,
   "scripts": {
     "build": "node ../../scripts/swc-build.mjs && npm run bundle-dts",
-    "bundle-dts": "dts-bundle-generator -o dist/index.d.ts --no-banner --silent --disable-symlinks-following src/index.d.ts",
+    "bundle-dts": "dts-bundle-generator -o dist/index.d.ts --no-banner --silent --disable-symlinks-following --export-referenced-types src/index.d.ts",
     "prepack": "npm run build"
   },
   "repository": {

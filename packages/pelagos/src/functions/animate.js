@@ -1,4 +1,4 @@
-const easing = (t) => (t < 0.5 ? t ** 4 * 8 : 1 - (--t) ** 4 * 8);
+const easing = (t) => (t < 0.5 ? t ** 4 * 8 : 1 - (t - 1) ** 4 * 8);
 
 /**
  * Invokes the specified function using an easing curve.

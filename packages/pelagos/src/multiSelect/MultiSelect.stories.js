@@ -72,7 +72,6 @@ export const ManyOptions = {
 	},
 };
 
-// eslint-disable-next-line react/prop-types -- story
 const LayeredMultiSelect = ({level}) => {
 	const [values, setValues] = useState([]);
 	return (
