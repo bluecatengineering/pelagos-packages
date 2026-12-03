@@ -8,5 +8,6 @@ export {default as FormTextArea} from './components/FormTextArea';
 export {default as FormTextInput} from './components/FormTextInput';
 export {default as FormToggle} from './components/FormToggle';
 export {default as FormListInput} from './components/FormListInput';
+export {default as FormPasswordInput} from './components/FormPasswordInput';
 export {default as FormRadioGroup} from './components/FormRadioGroup';
 export {default as FormSubmit} from './components/FormSubmit';

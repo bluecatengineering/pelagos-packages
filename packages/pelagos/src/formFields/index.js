@@ -5,6 +5,8 @@ export {default as FieldError} from './FieldError';
 export {default as FieldHelper} from './FieldHelper';
 export {default as FieldWrapper} from './FieldWrapper';
 export {default as OutputField} from './OutputField';
+export {default as PasswordInput} from './PasswordInput';
+export {default as PasswordInputField} from './PasswordInputField';
 export {default as TagInput} from './TagInput';
 export {default as TagInputField} from './TagInputField';
 export {default as TextArea} from './TextArea';

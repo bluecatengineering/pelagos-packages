@@ -201,6 +201,10 @@ msgstr ""
 msgid "Help"
 msgstr ""
 
+#: e401
+msgid "Hide password"
+msgstr ""
+
 #: 387
 msgid "Incomplete"
 msgstr ""
@@ -311,6 +315,10 @@ msgstr ""
 
 #: 9a9
 msgid "Selected"
+msgstr ""
+
+#: 044b
+msgid "Show password"
 msgstr ""
 
 #: 109
