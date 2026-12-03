@@ -201,6 +201,10 @@ msgstr "De"
 msgid "Help"
 msgstr "Ajuda"
 
+#: e401
+msgid "Hide password"
+msgstr "Ocultar palavra-passe"
+
 #: 387f
 msgid "Incomplete"
 msgstr "Incompleto"
@@ -312,6 +316,10 @@ msgstr "Deslocar para a direita"
 #: 9a97
 msgid "Selected"
 msgstr "Selecionado"
+
+#: 044b
+msgid "Show password"
+msgstr "Mostrar palavra-passe"
 
 #: 1098
 msgid "The default settings have been restored."

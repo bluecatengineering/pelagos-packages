@@ -201,6 +201,10 @@ msgstr "から"
 msgid "Help"
 msgstr "Help"
 
+#: e401
+msgid "Hide password"
+msgstr "パスワードを非表示"
+
 #: 387f
 msgid "Incomplete"
 msgstr "未完了"
@@ -312,6 +316,10 @@ msgstr "右にスクロール"
 #: 9a97
 msgid "Selected"
 msgstr "選択済み"
+
+#: 044b
+msgid "Show password"
+msgstr "パスワードを表示"
 
 #: 1098
 msgid "The default settings have been restored."

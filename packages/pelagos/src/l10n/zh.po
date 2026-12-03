@@ -201,6 +201,10 @@ msgstr "从"
 msgid "Help"
 msgstr "帮助"
 
+#: e401
+msgid "Hide password"
+msgstr "隐藏密码"
+
 #: 387f
 msgid "Incomplete"
 msgstr "不完整"
@@ -312,6 +316,10 @@ msgstr "向右滚动"
 #: 9a97
 msgid "Selected"
 msgstr "已选"
+
+#: 044b
+msgid "Show password"
+msgstr "显示密码"
 
 #: 1098
 msgid "The default settings have been restored."
