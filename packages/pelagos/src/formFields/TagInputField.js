@@ -1,8 +1,8 @@
 import PropTypes from 'prop-types';
 
-import TagInput from '../components/TagInput';
 import useRandomId from '../hooks/useRandomId';
 
+import TagInput from './TagInput';
 import FieldWrapper from './FieldWrapper';
 
 /** A form field wrapper for [TagInput](/docs/components-taginput--docs). */

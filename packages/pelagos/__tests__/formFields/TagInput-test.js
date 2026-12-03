@@ -1,11 +1,11 @@
 import {useRef, useState} from 'react';
 import {shallow} from 'enzyme';
 
-import TagInput from '../../src/components/TagInput';
+import TagInput from '../../src/formFields/TagInput';
 import Tag from '../../src/components/Tag';
 import useRandomId from '../../src/hooks/useRandomId';
 
-jest.unmock('../../src/components/TagInput');
+jest.unmock('../../src/formFields/TagInput');
 
 jest.mock('lodash-es/debounce', () => jest.fn((f) => (f && (f.cancel = jest.fn()), f)));
 

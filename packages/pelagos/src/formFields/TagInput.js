@@ -3,11 +3,11 @@ import PropTypes from 'prop-types';
 import {t} from '@bluecateng/l10n.macro';
 import identity from 'lodash-es/identity';
 
+import DefaultTag from '../components/DefaultTag';
+import Layer from '../components/Layer';
+import Tag from '../components/Tag';
 import useRandomId from '../hooks/useRandomId';
 
-import DefaultTag from './DefaultTag';
-import Layer from './Layer';
-import Tag from './Tag';
 import './TagInput.less';
 
 const renderDefaultTag = (tag, disabled, dft, handleRemove, tooltip) => (
