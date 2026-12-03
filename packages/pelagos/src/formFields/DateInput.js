@@ -4,13 +4,12 @@ import PropTypes from 'prop-types';
 import {t} from '@bluecateng/l10n.macro';
 import CalendarIcon from '@carbon/icons-react/es/Calendar';
 
+import Layer from '../components/Layer';
+import Calendar from '../components/Calendar';
+import IconButton from '../components/IconButton';
 import useLayer from '../hooks/useLayer';
 import useSelectPositioner from '../hooks/useSelectPositioner';
 import createPopUpTrap from '../functions/createPopUpTrap';
-
-import Layer from './Layer';
-import Calendar from './Calendar';
-import IconButton from './IconButton';
 
 import './DateInput.less';
 

@@ -1,8 +1,8 @@
 import PropTypes from 'prop-types';
 
-import DateInput from '../components/DateInput';
 import useRandomId from '../hooks/useRandomId';
 
+import DateInput from './DateInput';
 import FieldWrapper from './FieldWrapper';
 
 /** A form field wrapper for [DateInput](/docs/components-dateinput--docs). */

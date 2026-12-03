@@ -5,7 +5,7 @@ import WithLayers from '../../templates/WithLayers';
 
 import DateInputField from './DateInputField';
 
-import '../components/DateInput.stories.less';
+import './DateInput.stories.less';
 
 const handleChange = action('onChange');
 

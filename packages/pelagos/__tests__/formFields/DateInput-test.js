@@ -1,10 +1,10 @@
 import {useEffect, useRef, useState} from 'react';
 import {shallow} from 'enzyme';
 
-import DateInput from '../../src/components/DateInput';
+import DateInput from '../../src/formFields/DateInput';
 import createPopUpTrap from '../../src/functions/createPopUpTrap';
 
-jest.unmock('../../src/components/DateInput');
+jest.unmock('../../src/formFields/DateInput');
 
 const anyFunction = expect.any(Function);
 
