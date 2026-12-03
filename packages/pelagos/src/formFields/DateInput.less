@@ -9,9 +9,12 @@
 		overflow: hidden;
 
 		&__input {
-			width: 0;
+			min-width: 0;
 			flex: 1;
-			padding-right: @sp-48;
+
+			&[type] {
+				padding-right: @sp-32;
+			}
 
 			&[aria-invalid='true'] {
 				outline: 2px solid var(--support-error);
